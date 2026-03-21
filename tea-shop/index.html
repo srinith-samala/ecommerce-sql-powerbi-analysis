@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium Tea Shop - Discover the finest selection of artisan teas from around the world">
+    <title>Serenity Tea House - Premium Artisan Teas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h1>🍵 Serenity Tea House</h1>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#products" class="nav-link">Our Teas</a></li>
+                    <li><a href="#benefits" class="nav-link">Benefits</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li><a href="#" class="btn-cart" id="cartBtn">🛒 Cart (<span id="cartCount">0</span>)</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay">
+            <div class="container">
+                <div class="hero-content">
+                    <h2 class="hero-title">Discover the Art of Fine Tea</h2>
+                    <p class="hero-subtitle">Premium, hand-selected teas from the finest gardens around the world</p>
+                    <a href="#products" class="btn btn-primary">Explore Our Collection</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Story</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-content">
+                    <h3>A Journey Through Tea</h3>
+                    <p>Founded in 2010, Serenity Tea House has been dedicated to sourcing the finest loose-leaf teas from renowned tea gardens across Asia, Africa, and beyond. Our passion for tea goes beyond the leaf – it's about the experience, the ritual, and the moment of peace in every cup.</p>
+                    <p>We work directly with tea farmers, ensuring fair trade practices and sustainable cultivation methods. Each tea in our collection is carefully selected for its unique flavor profile, aroma, and quality.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h4>150+</h4>
+                            <p>Premium Teas</p>
+                        </div>
+                        <div class="stat">
+                            <h4>30+</h4>
+                            <p>Countries</p>
+                        </div>
+                        <div class="stat">
+                            <h4>10K+</h4>
+                            <p>Happy Customers</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <span>🫖</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Tea Collection</h2>
+                <div class="divider"></div>
+                <p>Explore our carefully curated selection of premium teas</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Teas</button>
+                <button class="filter-btn" data-filter="green">Green Tea</button>
+                <button class="filter-btn" data-filter="black">Black Tea</button>
+                <button class="filter-btn" data-filter="oolong">Oolong Tea</button>
+                <button class="filter-btn" data-filter="herbal">Herbal Tea</button>
+                <button class="filter-btn" data-filter="white">White Tea</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits">
+        <div class="container">
+            <div class="section-header">
+                <h2>Health Benefits of Tea</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🧘</div>
+                    <h3>Stress Relief</h3>
+                    <p>L-theanine in tea promotes relaxation and reduces stress levels naturally.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💪</div>
+                    <h3>Antioxidant Rich</h3>
+                    <p>Packed with polyphenols that protect cells from damage and boost immunity.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🧠</div>
+                    <h3>Mental Clarity</h3>
+                    <p>Improves focus, concentration, and cognitive function throughout the day.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">❤️</div>
+                    <h3>Heart Health</h3>
+                    <p>Regular tea consumption supports cardiovascular health and circulation.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Natural Energy</h3>
+                    <p>Gentle caffeine boost without the jitters or crash of coffee.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🌿</div>
+                    <h3>Weight Management</h3>
+                    <p>Supports metabolism and aids in healthy weight management naturally.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Customers Say</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"The quality of tea here is exceptional! The Dragon Well Green Tea has become my daily ritual. Highly recommend!"</p>
+                    <div class="customer">
+                        <strong>Sarah Johnson</strong>
+                        <span>New York, USA</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"I've tried many tea shops, but Serenity Tea House stands out. Their Darjeeling First Flush is simply divine!"</p>
+                    <div class="customer">
+                        <strong>Michael Chen</strong>
+                        <span>London, UK</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Fast shipping, beautiful packaging, and the tea tastes incredible. The herbal blends are my favorite!"</p>
+                    <div class="customer">
+                        <strong>Emma Williams</strong>
+                        <span>Sydney, Australia</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get in Touch</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Visit Us</h3>
+                    <div class="info-item">
+                        <strong>📍 Address</strong>
+                        <p>123 Tea Garden Lane<br>San Francisco, CA 94102</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>📞 Phone</strong>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>📧 Email</strong>
+                        <p>hello@serenityteahouse.com</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>🕒 Hours</strong>
+                        <p>Mon-Fri: 9:00 AM - 6:00 PM<br>Sat-Sun: 10:00 AM - 5:00 PM</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>🍵 Serenity Tea House</h4>
+                    <p>Your destination for premium, artisan teas from around the world.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#products">Our Teas</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Serenity Tea House. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Shopping Cart</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body" id="cartItems">
+                <p class="empty-cart">Your cart is empty</p>
+            </div>
+            <div class="modal-footer">
+                <div class="cart-total">
+                    <strong>Total: $<span id="cartTotal">0.00</span></strong>
+                </div>
+                <button class="btn btn-primary" id="checkoutBtn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
