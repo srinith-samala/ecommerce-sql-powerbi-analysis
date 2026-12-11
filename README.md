@@ -1,203 +1,275 @@
-# 📊 E-commerce Analytics — SQL + Power BI
+# 📊 E-commerce Retention & Revenue Analysis — SQL + Power BI
 
-An end-to-end data analytics project that analyzes **customer behavior, product performance, and revenue dynamics** using **SQL for data modeling** and **Power BI for visualization**.
+## 📌 Project Overview
 
-This project simulates how a real data analyst supports **marketing, product, and leadership teams** with data-driven insights.
+An end-to-end data analytics project focused on understanding customer behaviour, revenue fluctuations, customer churn, and product performance using SQL and Power BI.
+
+The main objective is to identify potential revenue risks, understand customer purchasing patterns, and recommend strategies to improve customer retention and revenue stability.
 
 ---
 
-## 🚀 Business Questions Answered
+## 🎯 Business Problem
 
-This project was built to answer real business problems.
+The e-commerce business experiences fluctuations in monthly revenue and a high customer churn rate.
 
-### 👥 Customer
-- Who are our highest-value customers?
-- How many customers are one-time vs repeat?
-- What is the churn rate?
-- How skewed is revenue toward VIP customers?
+This project aims to understand:
 
-### 💰 Revenue
-- How does revenue change month-to-month?
-- Which countries generate the most revenue?
-- How dependent is the business on new customers?
-
-### 📦 Product
-- Which products generate the most revenue?
-- Which products have high customer retention?
-- Which products combine **high retention + high revenue** (leverage products)?
+- Why monthly revenue is unstable.
+- How many customers return to make repeat purchases.
+- How much revenue depends on high-value customers.
+- Which products generate high revenue and repeat purchases.
+- Which countries contribute the most revenue.
 
 ---
 
 ## 🗂 Dataset
 
-**Source:** UCI Online Retail Dataset  
-**URL:** https://archive.ics.uci.edu/ml/datasets/Online+Retail  
+**Source:** UCI Online Retail Dataset
 
-**Columns**
-- InvoiceNo  
-- CustomerID  
-- InvoiceDate  
-- StockCode  
-- Description  
-- Quantity  
-- UnitPrice  
-- Country  
+**Dataset URL:** https://archive.ics.uci.edu/ml/datasets/Online+Retail
 
----
+**Records analyzed:** 541K+ transactions
 
-## 🛠 Tech Stack
+### Dataset Columns
 
-| Layer | Tool |
-|------|------|
-| Data Cleaning | SQL |
-| Data Modeling | SQL |
-| Business Logic | SQL + DAX |
-| Visualization | Power BI |
-| Reporting | Power BI Dashboards |
-| Version Control | GitHub |
+- InvoiceNo
+- CustomerID
+- InvoiceDate
+- StockCode
+- Description
+- Quantity
+- UnitPrice
+- Country
 
 ---
 
-## 📊 Dashboards Built
+## 🛠 Tools & Technologies
 
-The Power BI report contains **three business-focused pages**.
-
----
-
-### 1️⃣ Executive Overview  
-High-level view for leadership:
-
-- Total Revenue  
-- Total Customers  
-- Churn %  
-- Repeat %  
-- Monthly Revenue Trend  
-- Revenue by Country  
-- One-Time vs Repeat Customers  
-
-**Key Insight:**  
-Almost **50% of customers churn**, meaning revenue is highly dependent on **new customer acquisition** instead of loyalty.
+| Tool | Purpose |
+|---|---|
+| SQL | Data cleaning, transformation and analysis |
+| CTEs & Window Functions | Advanced data analysis |
+| DAX | Business metrics and KPI calculations |
+| Power BI | Dashboard development and visualization |
+| GitHub | Project documentation and version control |
 
 ---
 
-### 2️⃣ Customer Intelligence  
-Deep-dive into customer behavior:
+## ⚙️ Project Workflow
 
-- Top 10 Customers by Revenue  
-- Order Frequency Distribution  
-- Customer Retention Rate  
-- Revenue vs Orders (VIP vs casual buyers)
-
-**Key Insight:**  
-Revenue is **heavily skewed toward a small group of high-value customers**, creating a strong opportunity for **VIP retention strategies**.
-
----
-
-### 3️⃣ Product & Revenue Leverage  
-Identifies product-level business leverage:
-
-- Top 10 Products by Revenue  
-- Customers vs Product Retention  
-- Product Retention vs Product Revenue  
-
-**Key Insight:**  
-Only a **small number of products** combine **high retention + high revenue**, making them ideal for **promotions, bundles, and inventory prioritization**.
+1. Cleaned transactional data and handled missing customer IDs.
+2. Calculated revenue using quantity and unit price.
+3. Analyzed monthly revenue trends.
+4. Segmented customers into one-time and repeat customers.
+5. Identified inactive customers using their last purchase date.
+6. Analyzed customer revenue contribution and product-level retention.
+7. Developed three interactive Power BI dashboards.
+8. Identified business insights and recommended retention strategies.
 
 ---
 
-📁 Repository Structure
-ecommerce-sql-powerbi-analysis/
-│
-├── sql/
-│   └── ecommerce_analysis.sql      # All SQL queries used
-│
-├── powerbi/
-│   └── ecommerce_dashboard.pbix    # Power BI file
-│
-├── screenshots/
-│   ├── executive_overview.png
-│   ├── customer_intelligence.png
-│   └── product_leverage.png
-│
-└── README.md
+## 📊 Dashboards
 
+### 1️⃣ Executive Overview
+
+Provides a high-level view of overall business performance.
+
+**Key Metrics:**
+
+- Total Revenue
+- Total Customers
+- Customer Churn Rate
+- Repeat Customer Rate
+- Monthly Revenue Trend
+- Revenue by Country
+- One-Time vs Repeat Customers
+
+**Key Finding:**
+
+Approximately 51% of customers were classified as churned based on the defined inactivity threshold. Monthly revenue fluctuated between approximately £400K and £1.1M, highlighting potential revenue stability risks.
+
+---
+
+### 2️⃣ Customer Intelligence
+
+Focuses on understanding customer purchasing behaviour and revenue contribution.
+
+**Key Visualizations:**
+
+- Top 10 Customers by Revenue
+- Order Frequency Distribution
+- Customer Retention Rate
+- Customer Revenue vs Order Frequency
+
+**Key Finding:**
+
+A significant portion of revenue is concentrated among a small group of high-value customers. This highlights the importance of retaining valuable customers and encouraging repeat purchases.
+
+---
+
+### 3️⃣ Product & Revenue Leverage
+
+Identifies products that contribute to both revenue and repeat purchasing behaviour.
+
+**Key Visualizations:**
+
+- Top 10 Products by Revenue
+- Customers vs Product Retention
+- Product Retention vs Product Revenue
+
+**Key Finding:**
+
+Some products generate both high revenue and strong repeat purchasing behaviour. These products can be considered for promotions, product bundles, and inventory prioritization.
+
+---
+
+## 💡 Business Insights & Recommendations
+
+### Insight 1 — High Customer Churn
+
+**Finding:**
+
+Approximately 51% of customers were classified as inactive based on their last purchase date.
+
+**Business Recommendation:**
+
+- Introduce targeted customer reactivation campaigns.
+- Provide personalized product recommendations.
+- Encourage one-time customers to make a second purchase.
+
+**Expected Benefit:**
+
+Improved customer engagement and potential growth in repeat purchases.
+
+---
+
+### Insight 2 — Geographic Revenue Concentration
+
+**Finding:**
+
+A large portion of total revenue comes from the United Kingdom, creating dependency on a single market.
+
+**Business Recommendation:**
+
+- Strengthen customer retention in the UK.
+- Run controlled marketing experiments in secondary markets.
+- Evaluate customer behaviour before expanding internationally.
+
+**Expected Benefit:**
+
+Reduced geographic dependency and better allocation of marketing resources.
+
+---
+
+### Insight 3 — Customer Revenue Concentration
+
+**Finding:**
+
+High-value customers contribute a significant portion of overall revenue.
+
+**Business Recommendation:**
+
+- Introduce personalized loyalty programs for high-value customers.
+- Identify valuable customers who have become inactive.
+- Prioritize these customers in reactivation campaigns.
+
+**Expected Benefit:**
+
+Reduced customer-related revenue risk and improved customer loyalty.
+
+---
+
+### Insight 4 — Product-Level Retention
+
+**Finding:**
+
+Certain products combine high revenue contribution with strong repeat purchasing behaviour.
+
+**Business Recommendation:**
+
+- Prioritize these products in marketing campaigns.
+- Create relevant product bundles.
+- Consider product demand and repeat purchases during inventory planning.
+
+**Expected Benefit:**
+
+Potential improvement in repeat purchases and revenue performance.
+
+---
+
+## 📐 Analytical Methodology
+
+- **Revenue:** Quantity × Unit Price.
+- **Customer Churn:** Customers whose last purchase occurred before June 1, 2011.
+- **Repeat Customers:** Customers who placed more than one distinct order.
+- **Product Retention:** Customers who purchased the same product across multiple distinct months.
+- **Revenue Concentration:** Revenue contribution from high-value customers.
+
+---
+
+## ⚠️ Project Limitations
+
+- Customer churn is based on a fixed inactivity threshold rather than confirmed customer loss.
+- Product retention measures multi-month repurchase behaviour.
+- Transactions with missing customer IDs are excluded from customer analysis.
+- Returns and cancellations may influence revenue and purchasing metrics.
+- The analysis identifies historical patterns and potential business risks, not direct causal relationships.
+- Business recommendations are proposed strategies and have not been implemented or experimentally validated.
+
+---
+
+## 📁 Repository Structure
+
+    ecommerce-sql-powerbi-analysis/
+    │
+    ├── sql/
+    │   └── ecommerce_analysis.sql
+    │
+    ├── powerbi/
+    │   └── ecommerce_dashboard.pbix
+    │
+    ├── screenshots/
+    │   ├── executive_overview.png
+    │   ├── customer_intelligence.png
+    │   └── product_leverage.png
+    │
+    └── README.md
 
 ---
 
 ## 📷 Dashboard Preview
 
-Screenshots of all three dashboard pages are included in the `/screenshots` folder.
+Screenshots of all three Power BI dashboards are available in the screenshots folder.
 
 ---
 
-## 🧠 What This Project Demonstrates
+## 🧠 Skills Demonstrated
 
-- Writing **real business SQL**, not toy queries  
-- Customer segmentation (one-time vs repeat vs churn)  
-- Retention and loyalty analysis  
-- Revenue concentration & VIP detection  
-- Product-level leverage modeling  
-- Executive-ready Power BI dashboards  
-
-This mirrors how analytics teams operate in real companies.
+- SQL data cleaning and transformation
+- CTEs and window functions
+- Customer churn and retention analysis
+- Customer segmentation
+- Revenue concentration analysis
+- Product performance analysis
+- Power BI dashboard development
+- DAX calculations
+- Business problem-solving
+- Data storytelling
 
 ---
 
-## Business Interpretation & Recommendations
-Insight 1 = Engagement problem 
-1)Insight:
-Most low-value customers churn within 7 days because interact with only one product category and show low engagement beyond their first order.
+## 📌 Conclusion
 
-Why this is happening (data-backed reasoning):
-Customer-level analysis shows churned users have significantly fewer product interactions and category diversity compared to retained customers.
+This project demonstrates how transactional data can be used to understand customer behaviour, identify revenue risks, and support business decisions.
 
-Business Decision:
-Improve early-stage product discovery instead of relying on discounts to drive repeat purchases.
+The analysis highlights opportunities to improve customer retention, protect revenue from high-value customers, and prioritize products with strong repeat purchasing behaviour.
 
-Action:
-Introduce personalized product recommendations and category highlights within the first week after purchase, focusing on related or complementary products.
+---
 
-Expected Impact:
-Increasing product discovery could improve repeat purchase rates by 5–8%, leading to higher customer lifetime value without additional acquisition spend
+## 👤 Author
 
+**Srinith Samala**
 
-Insight 2 — Country imbalance
+Aspiring Data Analyst
 
-Insight:
-Revenue is heavily concentrated in one country, while other countries show lower repeat rates and contribution.
-
-Why (data-backed):
-Customer cohorts outside the dominant country have lower order frequency and higher early churn within the first 30 days.
-
-Business Decision:
-Adopt an ROI-driven international strategy instead of equal expansion.
-
-Action:
-Focus marketing and retention efforts on the dominant country and run controlled experiments in one secondary country.
-
-Expected Impact:
-Improved marketing ROI and reduced wasted spend in low-performing regions.
-
-
-🔹 Insight 3 — Monetary problem
-
-Insight:
-Customers with low first-order value are significantly more likely to churn.
-
-Why (data-backed):
-Data shows repeat customers have higher initial order value compared to churned users.
-
-Business Decision:
-Increase first-order value to improve long-term retention.
-
-Action:
-Introduce bundles or minimum-order incentives for first-time buyers.
-
-Expected Impact:
-Higher initial engagement leading to increased repeat purchase probability.
-
-## 📬 Author
-
-**Srinith Samala**  
-Aspiring Data Analyst  
-SQL • Power BI • Business Analytics  
+SQL | Power BI | Python | Business Analytics
