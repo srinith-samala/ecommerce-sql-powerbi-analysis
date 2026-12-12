@@ -24,11 +24,11 @@ This project aims to understand:
 
 ## 🗂 Dataset
 
-**Source:** UCI Online Retail Dataset
+**Source:** UCI Online Retail II Dataset
 
-**Dataset URL:** https://archive.ics.uci.edu/ml/datasets/Online+Retail
+**Dataset URL:** [https://archive.ics.uci.edu/ml/datasets/Online+Retail](https://archive.ics.uci.edu/dataset/502/online+retail+ii)
 
-**Records analyzed:** 800K+ transactions
+**Records analyzed:** 541k+ transactions
 
 ### Dataset Columns
 
