@@ -61,3 +61,10 @@ SELECT
     COUNT(DISTINCT CASE WHEN active_months = 1 THEN CustomerID END) AS churned_customers
 FROM customer_product
 GROUP BY StockCode;
+
+-- Compare each month's revenue with the next month's (window function: LEAD)
+SELECT
+    month,
+    total_revenue,
+    LEAD(total_revenue) OVER (ORDER BY month) AS next_month_revenue
+FROM monthly_revenue;
