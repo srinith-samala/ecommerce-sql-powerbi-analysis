@@ -28,7 +28,7 @@ This project aims to understand:
 
 **Dataset URL:** https://archive.ics.uci.edu/ml/datasets/Online+Retail
 
-**Records analyzed:** 541K+ transactions
+**Records analyzed:** 800K+ transactions
 
 ### Dataset Columns
 
